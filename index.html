@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ACEDO-MOIMBANTSI — Association Culturelle pour l'Éducation et le Développement d'Ouroveni, Moroni, Union des Comores. Rejoignez-nous pour soutenir l'éducation et le développement local." />
+  <meta name="theme-color" content="#16a34a" />
+
+  <!-- Open Graph (partage réseaux sociaux) -->
+  <meta property="og:title" content="ACEDO-MOIMBANTSI — Pour l'Éducation et le Développement d'Ouroveni" />
+  <meta property="og:description" content="Association Culturelle pour l'Éducation et le Développement d'Ouroveni, Moroni, Comores." />
+  <meta property="og:type" content="website" />
+
+  <title>ACEDO-MOIMBANTSI — Éducation & Développement d'Ouroveni</title>
+
+  <!--
+    Polices Google Fonts — chargées en différé pour performance mobile
+    Playfair Display : titres institutionnels élégants
+    Source Sans 3    : corps de texte ultra-lisible
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================================================
+       NAVIGATION PRINCIPALE (Fixed top)
+  ================================================ -->
+  <nav id="navbar" role="navigation" aria-label="Navigation principale">
+    <div class="container nav-inner">
+
+      <!-- Logo + Nom association + Drapeau (groupés ensemble) -->
+      <a href="#accueil" class="nav-logo" aria-label="ACEDO-MOIMBANTSI — Accueil">
+        <div class="logo-icon" aria-hidden="true">AC</div>
+        <div class="logo-texte">
+          <strong>ACEDO-MOIMBANTSI</strong>
+          <span>Ouroveni — Comores</span>
+        </div>
+        <!-- Drapeau Union des Comores (SVG inline — zéro requête HTTP) -->
+        <svg class="drapeau-comores" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg"
+             role="img" aria-label="Drapeau de l'Union des Comores">
+          <rect width="30" height="5"  y="0"  fill="#FFC61E"/>
+          <rect width="30" height="5"  y="5"  fill="#FFFFFF"/>
+          <rect width="30" height="5"  y="10" fill="#D21034"/>
+          <rect width="30" height="5"  y="15" fill="#3A75C4"/>
+          <polygon points="0,0 12,10 0,20" fill="#3A8A3A"/>
+          <circle cx="5.5" cy="10" r="3.2" fill="white"/>
+          <circle cx="6.6" cy="10" r="2.4" fill="#3A8A3A"/>
+          <text x="9.5" y="6.5"  font-size="2.5" fill="white" text-anchor="middle">★</text>
+          <text x="9.5" y="9.5"  font-size="2.5" fill="white" text-anchor="middle">★</text>
+          <text x="9.5" y="12.5" font-size="2.5" fill="white" text-anchor="middle">★</text>
+          <text x="9.5" y="15.5" font-size="2.5" fill="white" text-anchor="middle">★</text>
+        </svg>
+      </a>
+
+      <!-- Menu principal -->
+      <ul class="nav-menu" id="navMenu" role="list">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#missions">Nos Missions</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#soutien">Nous Soutenir</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#soutien" class="btn-cta-nav">❤ Faire un Don / Rejoindre</a></li>
+      </ul>
+
+      <!-- Bouton hamburger mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- ================================================
+       HERO SECTION
+  ================================================ -->
+  <section id="accueil" aria-label="Section d'accueil">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-contenu">
+
+        <!-- Badge animé -->
+        <div class="hero-badge">
+          Association active à Ouroveni, Moroni
+        </div>
+
+        <!-- Titre principal -->
+        <h1>
+          Agir ensemble pour<br />
+          <em>l'éducation et l'avenir</em><br />
+          d'Ouroveni
+        </h1>
+
+        <!-- Sous-titre -->
+        <p class="hero-sous-titre">
+          ACEDO-MOIMBANTSI s'engage au quotidien pour le développement social,
+          culturel et éducatif de notre localité à Moroni — avec le soutien de
+          notre diaspora et de tous nos partenaires.
+        </p>
+
+        <!-- Boutons d'action -->
+        <div class="hero-actions">
+          <a href="#soutien" class="btn-primaire">
+            ❤ Soutenir l'association
+          </a>
+          <a href="#missions" class="btn-secondaire">
+            ↓ Découvrir nos missions
+          </a>
+        </div>
+
+        <!-- Statistiques d'impact -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>3+</strong>
+            <span>Années d'action</span>
+          </div>
+          <div class="stat-item">
+            <strong>12+</strong>
+            <span>Projets réalisés</span>
+          </div>
+          <div class="stat-item">
+            <strong>200+</strong>
+            <span>Familles touchées</span>
+          </div>
+          <div class="stat-item">
+            <strong>1</strong>
+            <span>Communauté unie</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       SECTION NOS MISSIONS
+  ================================================ -->
+  <section id="missions" aria-labelledby="titre-missions">
+    <div class="container">
+
+      <div class="section-titre">
+        <div class="etiquette">Nos Piliers d'Action</div>
+        <h2 id="titre-missions">Ce pour quoi nous nous battons chaque jour</h2>
+        <p class="sous-titre">Trois axes fondamentaux guident toutes nos initiatives à Ouroveni.</p>
+      </div>
+
+      <div class="grille-missions">
+
+        <!-- Mission 1 : Éducation & Culture -->
+        <div class="carte-mission fade-in">
+          <div class="icone-mission vert" aria-hidden="true">📚</div>
+          <h3>Éducation &amp; Culture</h3>
+          <p>
+            Nous assurons un soutien scolaire régulier aux enfants d'Ouroveni,
+            participons à la rénovation des structures éducatives, et promouvons
+            activement la culture locale et l'épanouissement de la jeunesse
+            comorienne.
+          </p>
+        </div>
+
+        <!-- Mission 2 : Développement Local -->
+        <div class="carte-mission fade-in">
+          <div class="icone-mission bleu" aria-hidden="true">🏗️</div>
+          <h3>Développement Local</h3>
+          <p>
+            Amélioration du cadre de vie à Ouroveni à travers des initiatives
+            d'entraide communautaire, la création d'infrastructures collectives et
+            des projets d'aménagement qui renforcent la cohésion sociale de notre
+            quartier.
+          </p>
+        </div>
+
+        <!-- Mission 3 : Solidarité & Diaspora -->
+        <div class="carte-mission fade-in">
+          <div class="icone-mission ambre" aria-hidden="true">🌍</div>
+          <h3>Solidarité &amp; Diaspora</h3>
+          <p>
+            Nous créons un pont solide entre Ouroveni et ses natifs vivant à
+            l'étranger, mobilisant les ressources de la diaspora pour financer
+            des projets d'impact durable et pérenniser le lien avec notre localité.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       SECTION PROJETS & RÉALISATIONS
+  ================================================ -->
+  <section id="projets" aria-labelledby="titre-projets">
+    <div class="container">
+
+      <div class="section-titre">
+        <div class="etiquette">Transparence &amp; Impact</div>
+        <h2 id="titre-projets">Nos Projets &amp; Réalisations</h2>
+        <p class="sous-titre">Ce que nous avons accompli ensemble grâce à votre confiance et votre soutien.</p>
+      </div>
+
+      <div class="grille-projets">
+
+        <!-- Projet 1 -->
+        <article class="carte-projet fade-in">
+          <div class="projet-img edu" role="img" aria-label="Photo : Distribution de fournitures scolaires">
+            📦
+          </div>
+          <div class="projet-corps">
+            <div class="projet-annee">2023 — Éducation</div>
+            <h3>Distribution de Fournitures Scolaires</h3>
+            <p>
+              Plus de 150 kits scolaires complets distribués aux familles d'Ouroveni
+              en début d'année, réduisant la charge financière des parents et
+              favorisant la scolarisation.
+            </p>
+            <span class="projet-statut statut-realise">✓ Réalisé</span>
+          </div>
+        </article>
+
+        <!-- Projet 2 -->
+        <article class="carte-projet fade-in">
+          <div class="projet-img culture" role="img" aria-label="Photo : Espace culturel communautaire">
+            🏛️
+          </div>
+          <div class="projet-corps">
+            <div class="projet-annee">2023 — Culture</div>
+            <h3>Aménagement d'un Espace Culturel</h3>
+            <p>
+              Réhabilitation et aménagement d'un espace communautaire à Ouroveni
+              pour accueillir des activités culturelles, des réunions associatives
+              et des événements pour la jeunesse.
+            </p>
+            <span class="projet-statut statut-realise">✓ Réalisé</span>
+          </div>
+        </article>
+
+        <!-- Projet 3 -->
+        <article class="carte-projet fade-in">
+          <div class="projet-img infra" role="img" aria-label="Photo : Éclairage des ruelles">
+            💡
+          </div>
+          <div class="projet-corps">
+            <div class="projet-annee">2024 — Infrastructure</div>
+            <h3>Éclairage des Ruelles du Quartier</h3>
+            <p>
+              Installation de lampadaires dans les rues non éclairées d'Ouroveni
+              pour améliorer la sécurité des habitants et faciliter les déplacements
+              nocturnes des élèves et familles.
+            </p>
+            <span class="projet-statut statut-realise">✓ Réalisé</span>
+          </div>
+        </article>
+
+        <!-- Projet 4 — En cours -->
+        <article class="carte-projet fade-in">
+          <div class="projet-img solida" role="img" aria-label="Photo : Programme de soutien scolaire">
+            🎓
+          </div>
+          <div class="projet-corps">
+            <div class="projet-annee">2024–2025 — Éducation</div>
+            <h3>Programme de Soutien Scolaire Permanent</h3>
+            <p>
+              Création d'un cycle régulier de cours de soutien animé par des
+              bénévoles diplômés pour les élèves du primaire et du collège
+              d'Ouroveni, en soirée et le week-end.
+            </p>
+            <span class="projet-statut statut-cours">⏳ En cours</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       SECTION APPEL À LA SOLIDARITÉ
+  ================================================ -->
+  <section id="soutien" aria-labelledby="titre-soutien">
+    <div class="container soutien-inner">
+
+      <div class="section-titre">
+        <div class="etiquette" style="background:rgba(255,255,255,0.15);color:#fff;">Rejoignez-nous</div>
+        <h2 id="titre-soutien">Votre soutien change des vies à Ouroveni</h2>
+        <p class="soutien-intro">
+          Que vous soyez à Moroni, en France, à Mayotte ou partout dans le monde,
+          vous pouvez contribuer concrètement au développement de notre quartier.
+        </p>
+      </div>
+
+      <!-- Options de soutien -->
+      <div class="grille-soutien">
+
+        <div class="option-soutien fade-in">
+          <span class="emoji" aria-hidden="true">💰</span>
+          <h4>Don Financier</h4>
+          <p>Financer nos projets éducatifs et d'infrastructure directement via virement ou mobile money.</p>
+        </div>
+
+        <div class="option-soutien fade-in">
+          <span class="emoji" aria-hidden="true">📦</span>
+          <h4>Don Matériel</h4>
+          <p>Fournitures scolaires, équipements informatiques, matériaux de construction — tout compte.</p>
+        </div>
+
+        <div class="option-soutien fade-in">
+          <span class="emoji" aria-hidden="true">🙋</span>
+          <h4>Devenir Bénévole</h4>
+          <p>Offrir votre temps, vos compétences et votre énergie lors de nos actions sur le terrain.</p>
+        </div>
+
+        <div class="option-soutien fade-in">
+          <span class="emoji" aria-hidden="true">🤝</span>
+          <h4>Partenariat</h4>
+          <p>ONG, entreprises, institutions — co-construire des projets d'impact à Ouroveni avec nous.</p>
+        </div>
+
+      </div>
+
+      <!-- CTA WhatsApp — Bouton principal d'action -->
+      <div style="text-align:center;">
+        <p style="color:rgba(255,255,255,0.7);margin-bottom:1.2rem;font-size:0.95rem;">
+          La façon la plus rapide de nous rejoindre ou de nous soutenir :
+        </p>
+        <a
+          href="https://wa.me/2697000000?text=Bonjour%20ACEDO-MOIMBANTSI%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20vos%20projets%20%C3%A0%20Ouroveni%20et%20comment%20je%20peux%20y%20contribuer..."
+          class="btn-whatsapp"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Contacter ACEDO-MOIMBANTSI sur WhatsApp"
+        >
+          <!-- Icône WhatsApp SVG inline -->
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Contacter le secrétariat sur WhatsApp
+        </a>
+        <p style="color:rgba(255,255,255,0.45);font-size:0.78rem;margin-top:0.85rem;">
+          Réponse généralement sous 24h · Disponible en français, arabe et comorien
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================================================
+       SECTION CONTACT & FORMULAIRE
+  ================================================ -->
+  <section id="contact" aria-labelledby="titre-contact">
+    <div class="container">
+
+      <div class="section-titre">
+        <div class="etiquette">Nous Écrire</div>
+        <h2 id="titre-contact">Adhésion, Partenariat &amp; Questions</h2>
+        <p class="sous-titre">Remplissez ce formulaire pour une demande d'adhésion ou de partenariat.</p>
+      </div>
+
+      <div class="contact-grille">
+
+        <!-- Informations de contact -->
+        <div class="contact-info">
+          <h3>Retrouvez-nous</h3>
+          <p>
+            ACEDO-MOIMBANTSI est une association de proximité, ancrée dans le quotidien
+            d'Ouroveni. Nos bénévoles sont disponibles pour répondre à toutes vos questions.
+          </p>
+
+          <div class="info-ligne">
+            <span class="ic" aria-hidden="true">📍</span>
+            <div>
+              <strong>Adresse</strong>
+              Ouroveni, Moroni — Union des Comores
+            </div>
+          </div>
+
+          <div class="info-ligne">
+            <span class="ic" aria-hidden="true">📞</span>
+            <div>
+              <strong>Téléphone / WhatsApp</strong>
+              +269 700 00 00
+            </div>
+          </div>
+
+          <div class="info-ligne">
+            <span class="ic" aria-hidden="true">✉️</span>
+            <div>
+              <strong>Email</strong>
+              acedo.moimbantsi@gmail.com
+            </div>
+          </div>
+
+          <div class="info-ligne">
+            <span class="ic" aria-hidden="true">🕐</span>
+            <div>
+              <strong>Disponibilité</strong>
+              Lundi – Vendredi, 8h – 18h (heure de Moroni)
+            </div>
+          </div>
+
+          <!-- Drapeau décoratif + rappel affilié comores -->
+          <div style="margin-top:2rem;padding:1.2rem;background:var(--vert-clair);border-radius:12px;border-left:4px solid var(--vert);">
+            <p style="font-size:0.88rem;color:var(--vert-fonce);font-weight:600;margin-bottom:0.25rem;">
+              🇰🇲 Association déclarée — Union des Comores
+            </p>
+            <p style="font-size:0.82rem;color:var(--gris-texte);">
+              ACEDO-MOIMBANTSI opère en toute transparence, conformément aux lois
+              régissant les associations à l'Union des Comores.
+            </p>
+          </div>
+        </div>
+
+        <!-- Formulaire de contact -->
+        <div class="formulaire">
+          <h3>Formulaire de Contact</h3>
+          <form id="formulaireContact" novalidate>
+
+            <div class="form-groupe">
+              <label for="nom">Nom Complet *</label>
+              <input type="text" id="nom" name="nom" placeholder="Votre nom et prénom" required autocomplete="name" />
+            </div>
+
+            <div class="form-groupe">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="votre@email.com" autocomplete="email" />
+            </div>
+
+            <div class="form-groupe">
+              <label for="telephone">Téléphone / WhatsApp</label>
+              <input type="tel" id="telephone" name="telephone" placeholder="+269 ou +33..." autocomplete="tel" />
+            </div>
+
+            <div class="form-groupe">
+              <label for="objet">Objet de la demande *</label>
+              <select id="objet" name="objet" required>
+                <option value="" disabled selected>Choisissez une option</option>
+                <option value="adhesion">Adhésion à l'association</option>
+                <option value="don">Faire un don</option>
+                <option value="benevole">Devenir bénévole</option>
+                <option value="partenariat">Partenariat institutionnel</option>
+                <option value="information">Demande d'information générale</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+
+            <div class="form-groupe">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Décrivez votre demande ou comment vous souhaitez nous aider..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">
+              Envoyer ma demande →
+            </button>
+
+          </form>
+
+          <!-- Message de succès (affiché après envoi simulé) -->
+          <div class="message-succes" id="messageSucces" role="alert" aria-live="polite">
+            ✅ Merci ! Votre message a bien été envoyé. Nous vous répondrons dans les plus brefs délais.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FOOTER
+  ================================================ -->
+  <footer role="contentinfo">
+    <div class="container">
+
+      <div class="footer-grille">
+
+        <!-- Colonne 1 : À propos -->
+        <div>
+          <div class="footer-logo">
+            <div class="logo-icon" aria-hidden="true">AC</div>
+            <div>
+              <strong>ACEDO-MOIMBANTSI</strong>
+              <br />
+              <!-- Drapeau Comores mini footer -->
+              <svg width="24" height="16" viewBox="0 0 30 20" xmlns="http://www.w3.org/2000/svg"
+                   style="margin-top:4px;border-radius:2px;" role="img" aria-label="Drapeau des Comores">
+                <rect width="30" height="5"  y="0"  fill="#FFC61E"/>
+                <rect width="30" height="5"  y="5"  fill="#FFFFFF"/>
+                <rect width="30" height="5"  y="10" fill="#D21034"/>
+                <rect width="30" height="5"  y="15" fill="#3A75C4"/>
+                <polygon points="0,0 12,10 0,20" fill="#3A8A3A"/>
+                <circle cx="5.5" cy="10" r="3.2" fill="white"/>
+                <circle cx="6.6" cy="10" r="2.4" fill="#3A8A3A"/>
+                <text x="9.5" y="6.5"  font-size="2.5" fill="white" text-anchor="middle">★</text>
+                <text x="9.5" y="9.5"  font-size="2.5" fill="white" text-anchor="middle">★</text>
+                <text x="9.5" y="12.5" font-size="2.5" fill="white" text-anchor="middle">★</text>
+                <text x="9.5" y="15.5" font-size="2.5" fill="white" text-anchor="middle">★</text>
+              </svg>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Association Culturelle pour l'Éducation et le Développement d'Ouroveni.
+            Nous œuvrons pour un Ouroveni plus instruit, plus solidaire et plus développé —
+            avec la diaspora et pour les générations futures.
+          </p>
+          <div class="footer-socials" aria-label="Réseaux sociaux">
+            <a href="#" class="social-btn" aria-label="Page Facebook de l'association" title="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/2697000000" class="social-btn" aria-label="WhatsApp de l'association" title="WhatsApp" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Colonne 2 : Liens rapides -->
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-liens" role="list">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#missions">Nos Missions</a></li>
+            <li><a href="#projets">Projets &amp; Réalisations</a></li>
+            <li><a href="#soutien">Nous Soutenir</a></li>
+            <li><a href="#contact">Contact &amp; Adhésion</a></li>
+          </ul>
+        </div>
+
+        <!-- Colonne 3 : Contact & adresse -->
+        <div>
+          <h4>Nous Trouver</h4>
+          <address class="footer-adresse" style="font-style:normal;">
+            <strong>ACEDO-MOIMBANTSI</strong><br />
+            Ouroveni, Moroni<br />
+            Union des Comores<br />
+            <br />
+            <strong>Téléphone :</strong><br />
+            +269 700 00 00<br />
+            <br />
+            <strong>Email :</strong><br />
+            acedo.moimbantsi@gmail.com
+          </address>
+        </div>
+
+      </div>
+
+      <!-- Bas du footer : mentions légales -->
+      <div class="footer-bas">
+        <p>© 2024 ACEDO-MOIMBANTSI — Tous droits réservés</p>
+        <div style="display:flex;gap:1.5rem;flex-wrap:wrap;">
+          <a href="#">Mentions légales</a>
+          <a href="#">Politique de confidentialité</a>
+          <a href="#">Transparence financière</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Script JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
